@@ -22,10 +22,10 @@
 
 Data Analyst with a BCA (First Class with Distinction) and 1 year of experience validating master data, reconciling reports, and tracing data mismatches to the source in SAP S/4HANA. I explain data findings clearly to Sales, Purchase, and IT teams.
 
-| | |
-|---|---|
+|  |  |
+| --- | --- |
 | 🔭 **Latest build** | ControlBreaker, a MySQL project that tests procure-to-pay controls |
-| 📚 **Now studying** | Tableau and Power BI |
+| 📚 **Core BI tools** | Power BI, Tableau, and Matplotlib |
 | 💼 **Open to** | Analyst Trainee and Data Analyst roles |
 
 <div align="center">✦ ━━━━━━━━━━ 📜 ━━━━━━━━━━ ✦</div>
@@ -71,15 +71,15 @@ Data Analyst with a BCA (First Class with Distinction) and 1 year of experience 
 <img src="https://img.shields.io/badge/False%20Positives-0-D3A625?style=flat-square&labelColor=740001" alt="0 false positives">
 <img src="https://img.shields.io/badge/Value%20at%20Risk-INR%202%2C77%2C925-333333?style=flat-square" alt="INR 2,77,925 value at risk">
 
-A MySQL 8 control-testing project built on synthetic data. I designed a 9-table database with an ER diagram, planted 10 fraud and error scenarios, and wrote 10 SQL detection rules that caught all of them. Includes a stored procedure, reporting views, and 7 SQL scripts.
+A MySQL 8 control-testing project built on synthetic data. I designed a 9-table database with an ER diagram, planted 10 fraud and error scenarios, and wrote 10 SQL detection rules that caught all of them. The project includes a stored procedure, reporting views, and 7 SQL scripts.
 
 `MySQL` `SQL` `Stored Procedures` `Views` `Git`
 
-### 🎓 UniEventz: College Event Management System
+### 🎓 [UniEventz: College Event Management System](ADD_UNIEVENTZ_REPOSITORY_URL)
 
 *Final year project, led as Project Lead.*
 
-A web app for managing college events and student registrations, with event details, registration, and reporting backed by MySQL.
+A web application for managing college events and student registrations. It includes event details, registration, and reporting, with a MySQL database.
 
 `HTML` `CSS` `JavaScript` `MySQL`
 
@@ -89,20 +89,27 @@ A web app for managing college events and student registrations, with event deta
 
 **🏢 IT SAP Support (S/4HANA SD & MM)**, BESMAK Components Private Limited<br>
 <sub>Aug 2025 – Aug 2026</sub>
-- Validated customer, vendor, Business Partner, and material master records, fixing errors at the source
-- Reconciled General Ledger, cost centre, and Stock Transport Order reports; ran functional testing and UAT
-- Wrote SOPs, user manuals, and work instructions for SAP users
+
+- Validated customer, vendor, Business Partner, and material master records, correcting errors at the source
+- Reconciled General Ledger, cost centre, and Stock Transport Order reports and ran functional testing and UAT
+- Documented mismatches and created SOPs, user manuals, and work instructions for SAP users
+- Coordinated with Sales, Purchase, and IT teams to clarify requirements, obtain approvals, and close user requests
 
 **💻 Full Stack Developer Intern (Project Lead)**, Way2Me<br>
 <sub>May 2024 – Jul 2024</sub>
-- Led a team building a web-based College Event Management System, from planning to delivery
+
+- Led a team building a web-based College Event Management System, from planning through delivery
+- Developed the frontend, backend, and MySQL database
+- Tested and debugged the application to meet delivery deadlines
 
 <div align="center">✦ ━━━━━━━━━━ 🏆 ━━━━━━━━━━ ✦</div>
 
 ## 🏆 Credentials
 
-- 🎓 **BCA**, University of Madras (Avichi College of Arts and Science), 2022–2025, First Class with Distinction, CGPA 8.216 / 10
-- 📜 **Microsoft:** Model Data with Power BI · Prepare and Visualize Data with Microsoft Power BI · Explore Fundamental Relational Data Concepts (Dec 2026)
+- 🎓 **BCA**, University of Madras – Avichi College of Arts and Science, 2022–2025
+- 🥇 **First Class with Distinction**, CGPA: 8.216 / 10
+- 📜 **Microsoft Certifications:** Model Data with Power BI · Prepare and Visualize Data with Microsoft Power BI · Explore Fundamental Relational Data Concepts
+- 📜 **Additional learning:** Introduction to Data Science · Data Science using Python · MongoDB Database Admin and Node.js Developer Paths
 
 <div align="center">✦ ━━━━━━━━━━ 📊 ━━━━━━━━━━ ✦</div>
 
@@ -117,7 +124,7 @@ A web app for managing college events and student registrations, with event deta
 
 ## 📖 Writing
 
-**[Go Live Is Not the Finish Line](https://www.linkedin.com/in/mythili-g-data-analyst/recent-activity/articles/)**: lessons on master data, documentation, and support from my first year in SAP S/4HANA.
+[**Go Live Is Not the Finish Line**](ADD_LINKEDIN_ARTICLE_URL) — lessons on master data, documentation, and support from my first year in SAP S/4HANA.
 
 <div align="center">✦ ━━━━━━━━━━ 🦉 ━━━━━━━━━━ ✦</div>
 
@@ -125,7 +132,7 @@ A web app for managing college events and student registrations, with event deta
 
 ## 🦉 Owl Post
 
-I'm happy to talk about data analyst roles, SQL projects, and SAP data quality.
+I'm happy to discuss Data Analyst opportunities, SQL projects, and SAP data quality.
 
 <a href="https://www.linkedin.com/in/mythili-g-data-analyst"><img src="https://img.shields.io/badge/LinkedIn-740001?style=for-the-badge&logo=linkedin&logoColor=D3A625" alt="LinkedIn"></a>
 <a href="mailto:mythilig016@gmail.com"><img src="https://img.shields.io/badge/Email-D3A625?style=for-the-badge&logo=gmail&logoColor=740001" alt="Email"></a>
