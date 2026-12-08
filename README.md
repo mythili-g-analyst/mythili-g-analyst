@@ -1,86 +1,135 @@
-<h1 align="center">Mythili G</h1>
+<div align="center">
+
+# ⚡ Mythili G ⚡
+
+### Data Analyst &nbsp;·&nbsp; SQL &nbsp;·&nbsp; Excel &nbsp;·&nbsp; Power BI &nbsp;·&nbsp; SAP S/4HANA
+
+*Turning messy records into data you can trust.*
+
+📍 Chennai, Tamil Nadu, India
+
+<a href="https://www.linkedin.com/in/mythili-g-data-analyst"><img src="https://img.shields.io/badge/LinkedIn-740001?style=for-the-badge&logo=linkedin&logoColor=D3A625" alt="LinkedIn"></a>
+<a href="mailto:mythilig016@gmail.com"><img src="https://img.shields.io/badge/Owl%20Post-D3A625?style=for-the-badge&logo=gmail&logoColor=740001" alt="Email"></a>
+<a href="https://github.com/mythili-g-analyst/ControlBreaker"><img src="https://img.shields.io/badge/Latest%20Quest-ControlBreaker-740001?style=for-the-badge&logo=github&logoColor=D3A625" alt="ControlBreaker"></a>
+
+</div>
+
+<br>
+
+<div align="center">✦ ━━━━━━━━━━ 🪄 ━━━━━━━━━━ ✦</div>
+
+## 🪄 About Me
+
+Data Analyst with a BCA (First Class with Distinction) and 1 year of experience validating master data, reconciling reports, and tracing data mismatches to the source in SAP S/4HANA. I explain data findings clearly to Sales, Purchase, and IT teams.
+
+| | |
+|---|---|
+| 🔭 **Latest build** | ControlBreaker, a MySQL project that tests procure-to-pay controls |
+| 📚 **Now studying** | Tableau and Power BI |
+| 💼 **Open to** | Analyst Trainee and Data Analyst roles |
+
+<div align="center">✦ ━━━━━━━━━━ 📜 ━━━━━━━━━━ ✦</div>
+
+## 📜 The Spellbook (Skills)
+
+**🦁 Data Charms**<br>
+<img src="https://img.shields.io/badge/SQL-740001?style=flat-square&logo=mysql&logoColor=D3A625" alt="SQL">
+<img src="https://img.shields.io/badge/MySQL-740001?style=flat-square&logo=mysql&logoColor=D3A625" alt="MySQL">
+<img src="https://img.shields.io/badge/Excel-740001?style=flat-square&logo=microsoftexcel&logoColor=D3A625" alt="Excel">
+
+**🐍 Analysis Potions**<br>
+<img src="https://img.shields.io/badge/Python-1A472A?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Pandas-1A472A?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
+<img src="https://img.shields.io/badge/NumPy-1A472A?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
+
+**🦅 Visual Enchantments**<br>
+<img src="https://img.shields.io/badge/Power%20BI-0E1A40?style=flat-square&logo=powerbi&logoColor=F2C811" alt="Power BI">
+<img src="https://img.shields.io/badge/Tableau-0E1A40?style=flat-square&logo=tableau&logoColor=white" alt="Tableau">
+
+**🦡 Business Systems**<br>
+<img src="https://img.shields.io/badge/SAP%20S%2F4HANA-ECB939?style=flat-square&logo=sap&logoColor=black" alt="SAP S/4HANA">
+<img src="https://img.shields.io/badge/Master%20Data-ECB939?style=flat-square&logoColor=black" alt="Master Data Management">
+<img src="https://img.shields.io/badge/Procure--to--Pay-ECB939?style=flat-square&logoColor=black" alt="Procure-to-Pay">
+<img src="https://img.shields.io/badge/Internal%20Controls-ECB939?style=flat-square&logoColor=black" alt="Internal Controls">
+
+**🛠️ Everyday Tools**<br>
+<img src="https://img.shields.io/badge/HTML-333333?style=flat-square&logo=html5&logoColor=white" alt="HTML">
+<img src="https://img.shields.io/badge/CSS-333333?style=flat-square&logo=css3&logoColor=white" alt="CSS">
+<img src="https://img.shields.io/badge/JavaScript-333333?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+<img src="https://img.shields.io/badge/Git-333333?style=flat-square&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+
+<sub>Also: Data Cleaning · Data Validation · UAT and Functional Testing · Documentation</sub>
+
+<div align="center">✦ ━━━━━━━━━━ 🗺️ ━━━━━━━━━━ ✦</div>
+
+## 🗺️ Quests (Selected Projects)
+
+### 🔍 [ControlBreaker: Testing Procure-to-Pay Controls Using SQL](https://github.com/mythili-g-analyst/ControlBreaker)
+
+<img src="https://img.shields.io/badge/Scenarios%20Caught-10%20of%2010-740001?style=flat-square" alt="10 of 10 scenarios caught">
+<img src="https://img.shields.io/badge/False%20Positives-0-D3A625?style=flat-square&labelColor=740001" alt="0 false positives">
+<img src="https://img.shields.io/badge/Value%20at%20Risk-INR%202%2C77%2C925-333333?style=flat-square" alt="INR 2,77,925 value at risk">
+
+A MySQL 8 control-testing project built on synthetic data. I designed a 9-table database with an ER diagram, planted 10 fraud and error scenarios, and wrote 10 SQL detection rules that caught all of them. Includes a stored procedure, reporting views, and 7 SQL scripts.
+
+`MySQL` `SQL` `Stored Procedures` `Views` `Git`
+
+### 🎓 UniEventz: College Event Management System
+
+*Final year project, led as Project Lead.*
+
+A web app for managing college events and student registrations, with event details, registration, and reporting backed by MySQL.
+
+`HTML` `CSS` `JavaScript` `MySQL`
+
+<div align="center">✦ ━━━━━━━━━━ 🕰️ ━━━━━━━━━━ ✦</div>
+
+## 🕰️ Career Timeline
+
+**🏢 IT SAP Support (S/4HANA SD & MM)**, BESMAK Components Private Limited<br>
+<sub>Aug 2025 – Aug 2026</sub>
+- Validated customer, vendor, Business Partner, and material master records, fixing errors at the source
+- Reconciled General Ledger, cost centre, and Stock Transport Order reports; ran functional testing and UAT
+- Wrote SOPs, user manuals, and work instructions for SAP users
+
+**💻 Full Stack Developer Intern (Project Lead)**, Way2Me<br>
+<sub>May 2024 – Jul 2024</sub>
+- Led a team building a web-based College Event Management System, from planning to delivery
+
+<div align="center">✦ ━━━━━━━━━━ 🏆 ━━━━━━━━━━ ✦</div>
+
+## 🏆 Credentials
+
+- 🎓 **BCA**, University of Madras (Avichi College of Arts and Science), 2022–2025, First Class with Distinction, CGPA 8.216 / 10
+- 📜 **Microsoft:** Model Data with Power BI · Prepare and Visualize Data with Microsoft Power BI · Explore Fundamental Relational Data Concepts (Dec 2026)
+
+<div align="center">✦ ━━━━━━━━━━ 📊 ━━━━━━━━━━ ✦</div>
+
+## 📊 GitHub at a Glance
 
 <p align="center">
-  <strong>Data Analyst | SQL | Python | Excel | Power BI</strong>
+  <img src="https://img.shields.io/github/followers/mythili-g-analyst?style=for-the-badge&logo=github&color=740001&labelColor=D3A625&logoColor=740001" alt="GitHub followers">
+  <img src="https://img.shields.io/github/last-commit/mythili-g-analyst/ControlBreaker?style=for-the-badge&color=D3A625&labelColor=740001" alt="Last commit on ControlBreaker">
 </p>
 
-<p align="center">
-  <a href="mailto:mythilig016@gmail.com">Email</a> •
-  <a href="https://www.linkedin.com/in/mythili-g-data-analyst">LinkedIn</a> •
-  <a href="https://github.com/mythili-g-analyst">GitHub</a>
-</p>
+<div align="center">✦ ━━━━━━━━━━ 📖 ━━━━━━━━━━ ✦</div>
 
-## About
+## 📖 Writing
 
-Data Analyst with a BCA (First Class with Distinction) and one year of experience in SAP S/4HANA master data validation, report reconciliation, and root-cause analysis.
+**[Go Live Is Not the Finish Line](https://www.linkedin.com/in/mythili-g-data-analyst/recent-activity/articles/)**: lessons on master data, documentation, and support from my first year in SAP S/4HANA.
 
-Skilled in SQL, MySQL, Excel, Python, Pandas, NumPy, and Power BI. I enjoy identifying mismatches, testing controls, documenting processes, and communicating findings to technical and business stakeholders.
+<div align="center">✦ ━━━━━━━━━━ 🦉 ━━━━━━━━━━ ✦</div>
 
-Currently seeking **Analyst Trainee** or **Data Analyst** opportunities.
+<div align="center">
 
-## Skills
+## 🦉 Owl Post
 
-### Data and Programming
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+I'm happy to talk about data analyst roles, SQL projects, and SAP data quality.
 
-### BI and Visualization
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+<a href="https://www.linkedin.com/in/mythili-g-data-analyst"><img src="https://img.shields.io/badge/LinkedIn-740001?style=for-the-badge&logo=linkedin&logoColor=D3A625" alt="LinkedIn"></a>
+<a href="mailto:mythilig016@gmail.com"><img src="https://img.shields.io/badge/Email-D3A625?style=for-the-badge&logo=gmail&logoColor=740001" alt="Email"></a>
 
-### Tools and Web
-![SAP](https://img.shields.io/badge/SAP_S%2F4HANA-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<sub>⚡ Thanks for stopping by ⚡</sub>
 
-## Selected Projects
-
-### [ControlBreaker](https://github.com/mythili-g-analyst/ControlBreaker)
-
-A MySQL-based project for testing procure-to-pay controls using synthetic data.
-
-- Designed a 9-table database containing 200 baseline purchase orders and 10 planted scenarios.
-- Built 10 SQL detection rules and identified all 10 scenarios with 0 false positives.
-- Added a stored procedure, reporting views, coverage matrix, scorecard, and before-and-after comparison.
-- **Stack:** MySQL 8, SQL, MySQL Workbench, Git, GitHub
-
-### UniEventz
-
-A college event management system for event information, student registrations, and reporting.
-
-- Led the project as Project Lead.
-- Developed the frontend, backend, and MySQL database.
-- Built registration and reporting features and tested and debugged the application before delivery.
-- **Stack:** HTML, CSS, JavaScript, MySQL
-- **Repository:** [ADD_UNIEVENTZ_REPOSITORY_URL]
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mythili-g-analyst&show_icons=true&theme=default&hide_border=true" alt="GitHub statistics" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mythili-g-analyst&layout=compact&theme=default&hide_border=true" alt="Top languages" />
-</p>
-
-## Education
-
-**Bachelor of Computer Applications**  
-University of Madras, Avichi College of Arts and Science  
-First Class with Distinction | CGPA: 8.216 / 10 | 2022–2025
-
-## Contact
-
-- **Email:** [mythilig016@gmail.com](mailto:mythilig016@gmail.com)
-- **LinkedIn:** [Mythili G](https://www.linkedin.com/in/mythili-g-data-analyst)
-- **GitHub:** [mythili-g-analyst](https://github.com/mythili-g-analyst)
+</div>
